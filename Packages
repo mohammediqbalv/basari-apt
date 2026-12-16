@@ -1,0 +1,13 @@
+Package: basari
+Version: 1.0
+Architecture: all
+Maintainer: Basari
+Filename: pool/basari.deb
+Size: 698
+MD5sum: f9329bec0f3a66d31f2374c0cb0a212d
+SHA1: 9e5237c7eb95c2d8bb1f7553e6ee3b81cbbd8ee1
+SHA256: 1d61d638fa498a0d9d629ee523a52d01d3ddec9d6dd51c879aeeffb92b2fca3b
+Section: utils
+Priority: optional
+Description: Colorful animated terminal greeting
+
